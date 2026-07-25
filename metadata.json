@@ -1,0 +1,6 @@
+{
+  "name": "Tory Burch Member Rewards",
+  "description": "Exclusive Tory Burch member rewards and gift card claim portal",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
